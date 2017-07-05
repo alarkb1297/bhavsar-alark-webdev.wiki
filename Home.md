@@ -8,4 +8,6 @@ The repo created here is used for the CS4550 Web Development class. It will be w
 
 ## Links
 
-[Heroku](https://bhavsar-alark-webdev.herokuapp.com)  Project  Assignments  
+[Heroku](https://bhavsar-alark-webdev.herokuapp.com)  
+Project  
+Assignments    
