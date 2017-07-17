@@ -31,7 +31,7 @@ i.	Student
         a.	To see what other teachers are reading/assigning  
         b.	To lead a booKlub discussion for their students  
         Reading Enthusiast  
-        a.	To see what other reading enthusiasts are reading and discussing the books they are
+        a.	To see what other reading enthusiasts are reading and discussing the books they are  
         b.	Give advice to students in booKlubs  
 j.	Student  
         a.	Student searches for a book  
