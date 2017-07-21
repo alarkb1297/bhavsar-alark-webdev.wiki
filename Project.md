@@ -18,12 +18,12 @@ h.	Student
         c.	To see where to buy a book that is assigned  
         Teacher  
         a.	See what booKlubs are trending so they can assign a trending book to their class  
-        b.	To search for the next book to assign  
+        b.	To start a bookKlub 
         c.	To have their students follow them and see what they should be currently reading  
         Reading Enthusiast  
         a.	To follow other reading enthusiasts to see what they’re reading  
         b.	To follow a booKlub and discuss the current book they’re reading  
-        c.	To see the description of a book they want to read next  
+        c.	To start a booKlub  
 i.	Student  
         a.	Follow teacher to see what book is currently assigned  
         b.	Follow the current booKlub and see other students’ inputs on the book at hand  
